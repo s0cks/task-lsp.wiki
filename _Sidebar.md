@@ -1,5 +1,5 @@
 * [[Home]]
 * [[Building]]
 * [Install Guide](InstallGuide)
-* [Editor Setup](EditorSetup)
+* [Editor Setup](Editor-Setup)
 * [Developer Guide](DeveloperGuide)
